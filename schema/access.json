@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "designate-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "osAuthUrl",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osAuthUrl",
+        "inputType": "url"
+      },
+      {
+        "name": "osUsername",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osUsername"
+      },
+      {
+        "name": "osPassword",
+        "valueType": "secret",
+        "labelKey": "plugin.designate-dns.access.osPassword",
+        "secret": true
+      },
+      {
+        "name": "osUserId",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osUserId"
+      },
+      {
+        "name": "osApplicationCredentialId",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osApplicationCredentialId"
+      },
+      {
+        "name": "osApplicationCredentialName",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osApplicationCredentialName"
+      },
+      {
+        "name": "osApplicationCredentialSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.designate-dns.access.osApplicationCredentialSecret",
+        "secret": true
+      },
+      {
+        "name": "osProjectName",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osProjectName"
+      },
+      {
+        "name": "osRegionName",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.access.osRegionName"
+      }
+    ]
+  }
+}

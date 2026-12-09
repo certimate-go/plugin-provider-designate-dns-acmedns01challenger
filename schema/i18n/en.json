@@ -1,0 +1,16 @@
+{
+  "plugin.designate-dns.name": "Designate DNSaaS for Openstack",
+  "plugin.designate-dns.description": "ACME DNS-01 via Designate DNSaaS for Openstack.",
+  "plugin.designate-dns.access.osAuthUrl": "Identity endpoint URL",
+  "plugin.designate-dns.access.osUsername": "Username",
+  "plugin.designate-dns.access.osPassword": "Password",
+  "plugin.designate-dns.access.osUserId": "User ID",
+  "plugin.designate-dns.access.osApplicationCredentialId": "Application credential ID",
+  "plugin.designate-dns.access.osApplicationCredentialName": "Application credential name",
+  "plugin.designate-dns.access.osApplicationCredentialSecret": "Application credential secret",
+  "plugin.designate-dns.access.osProjectName": "Project name",
+  "plugin.designate-dns.access.osRegionName": "Region name",
+  "plugin.designate-dns.config.osProjectId": "Project ID",
+  "plugin.designate-dns.config.osTenantName": "Tenant name (deprecated see OS_PROJECT_NAME and OS_PROJECT_ID)",
+  "plugin.designate-dns.config.zoneName": "The zone name to use in the OpenStack Project to manage TXT records"
+}

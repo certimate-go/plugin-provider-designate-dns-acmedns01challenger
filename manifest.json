@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "designate-dns",
+  "access_provider_type": "designate-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "designate-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.designate-dns.name",
+  "description": "ACME DNS-01 via Designate DNSaaS for Openstack."
+}

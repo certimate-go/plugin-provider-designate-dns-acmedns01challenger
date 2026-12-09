@@ -1,0 +1,16 @@
+{
+  "plugin.designate-dns.name": "Designate DNSaaS for Openstack",
+  "plugin.designate-dns.description": "通过 Designate DNSaaS for Openstack 完成 ACME DNS-01 验证。",
+  "plugin.designate-dns.access.osAuthUrl": "OS 认证 URL",
+  "plugin.designate-dns.access.osUsername": "OS 用户名",
+  "plugin.designate-dns.access.osPassword": "OS 密码",
+  "plugin.designate-dns.access.osUserId": "OS 用户 ID",
+  "plugin.designate-dns.access.osApplicationCredentialId": "OS 应用 凭证 ID",
+  "plugin.designate-dns.access.osApplicationCredentialName": "OS 应用 凭证 名称",
+  "plugin.designate-dns.access.osApplicationCredentialSecret": "OS 应用 凭证 密钥",
+  "plugin.designate-dns.access.osProjectName": "OS 项目 名称",
+  "plugin.designate-dns.access.osRegionName": "OS 区域 名称",
+  "plugin.designate-dns.config.osProjectId": "OS 项目 ID",
+  "plugin.designate-dns.config.osTenantName": "OS 租户 名称",
+  "plugin.designate-dns.config.zoneName": "区域 名称"
+}

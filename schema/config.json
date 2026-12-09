@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "designate-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "osProjectId",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.config.osProjectId"
+      },
+      {
+        "name": "osTenantName",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.config.osTenantName"
+      },
+      {
+        "name": "zoneName",
+        "valueType": "text",
+        "labelKey": "plugin.designate-dns.config.zoneName"
+      }
+    ]
+  }
+}
